@@ -1,0 +1,8 @@
+PËR PËRDORIM PA INTERNET (opsionale)
+====================================
+Faqja ngarkon Three.js nga interneti (cdn.jsdelivr.net).
+Nëse doni që 3D të punojë edhe pa internet, shkarkoni këtë skedar:
+
+  https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js
+
+dhe ruajeni këtu me emrin:  three.min.js

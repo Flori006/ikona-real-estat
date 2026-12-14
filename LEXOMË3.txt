@@ -1,0 +1,12 @@
+MATERIALE 3D NGA ARKITEKTI (opsionale)
+=====================================
+
+Kreu i faqes përdor vizualizimet reale të zhvilluesit. Për ta bërë edhe më
+"3D" nga jashtë, mund t'i kërkoni arkitektit:
+
+  - Një sekuencë renderash 360° rreth ndërtesës (36–72 kuadro, JPG, e njëjta
+    lartësi kamere), për rrotullim real të ndërtesës me gisht/maus; ose
+  - Një video me dron ose animacion kamere (MP4, 1920x1080 ose 4K).
+
+Dërgojini dhe programuesi i shton te kreu i faqes (js/hero.js).
+Për brendësinë: shihni assets/panoramas/LEXOMË.txt.

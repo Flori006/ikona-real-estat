@@ -1,0 +1,23 @@
+FOTO / RENDERA 360° PËR TURIN VIRTUAL
+=====================================
+
+Kjo e bën turin të duket real.
+
+1. Merrni një foto 360° për çdo dhomë:
+   - apartament i ndërtuar: kamerë 360° (Insta360, Ricoh Theta) ose fotograf;
+   - projekt në ndërtim: kërkojini arkitektit "rendera 360° equirectangular"
+     (Lumion, Enscape, D5, Twinmotion, V-Ray i nxjerrin direkt).
+   Formati: JPG, raport 2:1 (p.sh. 8192 x 4096). Mbajeni nën ~5 MB.
+2. Vendosini këtu, p.sh.:
+      assets/panoramas/ndenja.jpg
+      assets/panoramas/kuzhina.jpg
+3. Hapni js/data.js, gjeni IKONA.tourPanoramas në fund dhe shkruani p.sh.:
+      living:  { src: 'assets/panoramas/ndenja.jpg', start: 0,
+                 links: [ { to: 'kitchen', yaw: 60, pitch: -10 } ] },
+      kitchen: { src: 'assets/panoramas/kuzhina.jpg', start: 0,
+                 links: [ { to: 'living', yaw: 180, pitch: -10 } ] },
+   start = nga ku nis pamja (gradë), links = pikat e arta drejt dhomave të tjera
+   (yaw: majtas - / djathtas +, pitch: lart + / poshtë -).
+4. Butonat "Tur virtual" shfaqen vetë sapo të ketë të paktën një dhomë.
+
+Fotot 360° ngarkohen kur faqja është online ose e hapur me START-IKONA.bat.
