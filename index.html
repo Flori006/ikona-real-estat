@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IKONA REAL ESTATE | Prona luksoze në Shqipëri</title>
+  <meta name="claude:search" content="Faqe interneti e një agjencie pronash në Shqipëri, në të zezë mat dhe ar shampanjë. Hapet me vizualizimin real të një kulle banimi ku katet zgjidhen drejt mbi foto, ka tur virtual apartamenti, listime në shitje, me qira dhe biznesi me filtra, tabelë disponueshmërie dhe rezervim takimi në WhatsApp. Ngjason me prezantimet e projekteve luksoze të Dubait.">
+  <meta name="description" content="IKONA REAL ESTATE: apartamente, vila dhe prona biznesi në shitje dhe me qira në Shqipëri. Eksploroni Blocks Tirana Residence në 3D.">
+  <meta name="theme-color" content="#161512">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sq_AL">
+  <meta property="og:site_name" content="IKONA REAL ESTATE">
+  <meta property="og:title" content="IKONA REAL ESTATE | Blocks Tirana Residence">
+  <meta property="og:description" content="Apartamente 2+1 të lira në Blocks Tirana Residence, Rruga Sotir Caci, Tiranë. Eksploroni ndërtesën në 3D, planimetritë dhe caktoni një vizitë.">
+  <!-- Pas publikimit, shtoni adresën e plotë të fotos, p.sh.:
+  <meta property="og:image" content="https://DOMENI-JUAJ/assets/img/render-night.jpg"> -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "IKONA REAL ESTATE",
+    "telephone": "+355693714475",
+    "address": { "@type": "PostalAddress", "addressLocality": "Tiranë", "addressCountry": "AL" },
+    "areaServed": ["Tiranë", "Durrës"],
+    "sameAs": ["https://instagram.com/flori_ikona_real_estate"]
+  }
+  </script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ============ EKRANI I NGARKIMIT ============ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <svg class="loader-mark" viewBox="0 0 120 160" aria-hidden="true">
+        <path d="M60 4 L116 40 L116 156 L4 156 L4 40 Z" />
+        <line x1="60" y1="4" x2="60" y2="156" />
+      </svg>
+      <p class="loader-word">IKONA</p>
+      <p class="loader-sub">Real Estate</p>
+      <div class="loader-bar"><span id="loader-progress"></span></div>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGIMI ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand" aria-label="IKONA REAL ESTATE, kreu">
+      <svg viewBox="0 0 120 160" class="brand-mark" aria-hidden="true"><path d="M60 4 L116 40 L116 156 L4 156 L4 40 Z"/><line x1="60" y1="4" x2="60" y2="156"/></svg>
+      <span class="brand-word">IKONA</span>
+      <span class="brand-sub">Real Estate</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Menyja kryesore">
+      <a href="#home">Kreu</a>
+      <a href="#shitje">Në shitje</a>
+      <a href="#qira">Me qira</a>
+      <a href="#biznes">Biznes</a>
+      <a href="#projekte">Projekte luksoze</a>
+      <a href="#rreth">Rreth nesh</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-phone js-phone" href="#">+355</a>
+      <a class="btn btn-gold btn-sm js-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="nav-burger" id="nav-burger" aria-label="Hap menynë" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ KREU: PREZANTIMI 3D ============ -->
+    <section id="home" class="hero" aria-label="Blocks Tirana Residence në 3D">
+      <div class="hero-stage">
+        <div class="hero-photo" id="hero-photo">
+          <img class="hero-bg" src="assets/img/render-night.jpg" alt="" aria-hidden="true">
+          <div class="shot" id="shot-night" style="width:1800px;height:1800px">
+            <div class="shot-ext ext-l"></div><div class="shot-ext ext-r"></div><div class="shot-ext ext-t"></div><div class="shot-ext ext-b"></div>
+            <img src="assets/img/render-night.jpg" width="1800" height="1800" alt="Blocks Tirana Residence në mbrëmje, Rruga Sotir Caci, Tiranë" fetchpriority="high">
+            <svg id="floor-svg" class="floor-svg" aria-label="Katet e ndërtesës"></svg>
+          </div>
+          <div class="shot shot-day" id="shot-day" style="width:1554px;height:1092px">
+            <img src="assets/img/render-day.jpg" width="1554" height="1092" alt="Blocks Tirana Residence gjatë ditës, nga rruga" loading="lazy">
+          </div>
+        </div>
+        <div class="hero-vignette"></div>
+        <div class="floor-tip" id="floor-tip" hidden></div>
+
+        <div class="chapters">
+          <article class="chapter" data-from="0" data-to="0.2">
+            <p class="chapter-kicker">IKONA REAL ESTATE prezanton</p>
+            <h1 class="display">Blocks Tirana<br>Residence</h1>
+            <p class="chapter-text">Një kullë banimi me 84 apartamente në Rrugën "Sotir Caci", Tiranë.</p>
+          </article>
+          <article class="chapter" data-from="0.22" data-to="0.42">
+            <h2 class="display-md">14 kate banimi mbi një podium tregtar</h2>
+            <p class="chapter-text">Ballkone të gjera në çdo njësi, fasadë e bardhë dhe dyqane në katin përdhe, në Rrugën "Sotir Caci".</p>
+          </article>
+          <article class="chapter" data-from="0.44" data-to="0.64">
+            <h2 class="display-md">1+1, 2+1 dhe 3+1</h2>
+            <dl class="chapter-facts">
+              <div><dt>Sipërfaqe neto</dt><dd>57–110 m²</dd></div>
+              <div><dt>Apartamente</dt><dd>84</dd></div>
+              <div><dt>Zhvillues</dt><dd>A&amp;E Development</dd></div>
+            </dl>
+          </article>
+          <article class="chapter chapter-explore" data-from="0.68" data-to="1.01">
+            <h2 class="display-md">Zgjidhni katin tuaj</h2>
+            <p class="chapter-text"><strong id="free-count">63</strong> apartamente 2+1 janë ende të lira. Prekni një kat në ndërtesë ose zgjidhni nga lista.</p>
+            <div class="chapter-ctas">
+              <button class="btn btn-gold js-open-tour" data-code="A-102">Nis turin virtual</button>
+              <a class="btn btn-ghost" href="#projekte">Tabela e disponueshmërisë</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Eksploruesi i kateve -->
+        <aside class="explorer" id="explorer" aria-label="Zgjedhja e katit">
+          <div class="explorer-head">
+            <p class="explorer-title">Katet</p>
+            <p class="explorer-note"><span class="dot dot-available"></span>të lira</p>
+          </div>
+          <ol class="floor-list" id="floor-list"></ol>
+          <div class="unit-panel" id="unit-panel" hidden>
+            <div class="unit-panel-head">
+              <button class="link-back" id="unit-back">Të gjitha katet</button>
+              <p class="unit-panel-floor" id="unit-panel-floor">Kati</p>
+            </div>
+            <ul class="unit-list" id="unit-list"></ul>
+          </div>
+        </aside>
+
+        <div class="unit-card" id="unit-card" hidden>
+          <button class="unit-card-close" id="unit-card-close" aria-label="Mbyll">×</button>
+          <p class="unit-card-code" id="uc-code">A-102</p>
+          <p class="unit-card-meta" id="uc-meta"></p>
+          <p class="status" id="uc-status"></p>
+          <div class="unit-card-actions">
+            <button class="btn btn-gold btn-sm" id="uc-details">Shiko detajet</button>
+            <button class="btn btn-ghost btn-sm" id="uc-tour">Tur virtual</button>
+          </div>
+        </div>
+
+        <div class="scroll-cue" id="scroll-cue"><span></span>Lëvizni poshtë</div>
+        <div class="hero-progress"><span id="hero-progress-bar"></span></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJEKTE LUKSOZE ============ -->
+    <section id="projekte" class="section section-project">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display-lg">Projekte luksoze</h2>
+          <p class="lead">Projektet e reja që IKONA përfaqëson, me planimetri, disponueshmëri në kohë reale dhe tur virtual.</p>
+        </header>
+
+        <div class="project-feature">
+          <figure class="project-hero-img js-gallery" data-gallery="project">
+            <img src="assets/img/render-night.jpg" alt="Blocks Tirana Residence në mbrëmje" loading="lazy">
+          </figure>
+          <div class="project-copy">
+            <h3 class="display-md">Blocks Tirana Residence</h3>
+            <p class="project-address">Rruga "Sotir Caci", Tiranë</p>
+            <dl class="spec-list">
+              <div><dt>Zhvillues</dt><dd>A&amp;E Development sh.p.k.</dd></div>
+              <div><dt>Kate banimi</dt><dd>14</dd></div>
+              <div><dt>Apartamente</dt><dd>84 (6 në kat)</dd></div>
+              <div><dt>Tipologji</dt><dd>1+1, 2+1, 3+1</dd></div>
+              <div><dt>Të lira tani</dt><dd class="gold"><span id="proj-free">63</span> apartamente 2+1</dd></div>
+            </dl>
+            <div class="btn-row">
+              <a class="btn btn-gold" href="#shitje" data-filter-type="2+1" data-filter-status="available">Shiko apartamentet e lira</a>
+              <button class="btn btn-ghost js-open-tour" data-code="A-102">Nis turin virtual</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-strip">
+          <figure class="js-gallery" data-gallery="project"><img src="assets/img/render-day.jpg" alt="Blocks Tirana Residence gjatë ditës" loading="lazy"></figure>
+          <figure class="js-gallery paper" data-gallery="project"><img src="assets/img/siteplan.jpg" alt="Planvendosja e objektit" loading="lazy"></figure>
+          <div class="map-frame">
+            <iframe title="Harta e Blocks Tirana Residence" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Rruga%20Sotir%20Caci%2C%20Tiran%C3%AB&amp;z=16&amp;output=embed"></iframe>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rruga%20Sotir%20Caci%2C%20Tiran%C3%AB" target="_blank" rel="noopener">Hap në Google Maps</a>
+          </div>
+        </div>
+
+        <div class="availability">
+          <div class="availability-head">
+            <h3 class="display-sm">Tabela e disponueshmërisë</h3>
+            <ul class="legend">
+              <li><span class="dot dot-available"></span>E lirë</li>
+              <li><span class="dot dot-reserved"></span>E rezervuar</li>
+              <li><span class="dot dot-sold"></span>E shitur</li>
+            </ul>
+          </div>
+          <div class="matrix-scroll">
+            <table class="matrix" id="matrix" aria-label="Disponueshmëria sipas katit dhe njësisë"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NË SHITJE ============ -->
+    <section id="shitje" class="section section-listings" data-category="sale">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display-lg">Prona në shitje</h2>
+          <p class="lead">Kërkoni sipas tipologjisë, sipërfaqes, katit dhe statusit.</p>
+        </header>
+        <form class="filters" data-for="sale" onsubmit="return false">
+          <label class="field field-search"><span>Kërko</span><input type="search" name="q" placeholder="Kodi, qyteti ose rruga"></label>
+          <label class="field"><span>Tipologjia</span>
+            <select name="type"><option value="">Të gjitha</option><option>1+1</option><option>2+1</option><option>3+1</option></select></label>
+          <label class="field"><span>Statusi</span>
+            <select name="status"><option value="">Të gjitha</option><option value="available">Vetëm të lira</option><option value="sold">Të shitura</option></select></label>
+          <label class="field"><span>Kati</span>
+            <select name="floor"><option value="">Çdo kat</option><option value="1-4">1–4</option><option value="5-9">5–9</option><option value="10-14">10–14</option></select></label>
+          <label class="field"><span>Min. m² neto</span><input type="number" name="min" min="0" step="5" placeholder="0"></label>
+          <label class="field"><span>Rendit</span>
+            <select name="sort"><option value="status">Të lirat së pari</option><option value="area-desc">Sipërfaqja (më e madhe)</option><option value="area-asc">Sipërfaqja (më e vogël)</option><option value="floor-desc">Kati (më i lartë)</option><option value="price-asc">Çmimi (më i ulët)</option></select></label>
+        </form>
+        <p class="results-count" aria-live="polite"></p>
+        <div class="grid" data-grid="sale"></div>
+        <button class="btn btn-ghost btn-more" data-more="sale" hidden>Shfaq më shumë</button>
+      </div>
+    </section>
+
+    <!-- ============ ME QIRA ============ -->
+    <section id="qira" class="section section-listings section-alt" data-category="rent">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display-lg">Prona me qira</h2>
+          <p class="lead">Apartamente të mobiluara dhe të pamobiluara për afat të shkurtër dhe të gjatë.</p>
+        </header>
+        <form class="filters" data-for="rent" onsubmit="return false">
+          <label class="field field-search"><span>Kërko</span><input type="search" name="q" placeholder="Qyteti ose zona"></label>
+          <label class="field"><span>Tipologjia</span>
+            <select name="type"><option value="">Të gjitha</option><option>1+1</option><option>2+1</option><option>3+1</option></select></label>
+          <label class="field"><span>Rendit</span>
+            <select name="sort"><option value="status">Më të rejat</option><option value="price-asc">Çmimi (më i ulët)</option><option value="area-desc">Sipërfaqja (më e madhe)</option></select></label>
+        </form>
+        <p class="results-count" aria-live="polite"></p>
+        <div class="grid" data-grid="rent"></div>
+      </div>
+    </section>
+
+    <!-- ============ BIZNES ============ -->
+    <section id="biznes" class="section section-listings" data-category="business">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display-lg">Prona biznesi</h2>
+          <p class="lead">Dyqane, zyra dhe ambiente tregtare në shitje ose me qira.</p>
+        </header>
+        <form class="filters" data-for="business" onsubmit="return false">
+          <label class="field field-search"><span>Kërko</span><input type="search" name="q" placeholder="Qyteti ose lloji"></label>
+          <label class="field"><span>Lloji</span>
+            <select name="type"><option value="">Të gjitha</option><option>Dyqan</option><option>Zyrë</option></select></label>
+          <label class="field"><span>Rendit</span>
+            <select name="sort"><option value="status">Më të rejat</option><option value="area-desc">Sipërfaqja (më e madhe)</option></select></label>
+        </form>
+        <p class="results-count" aria-live="polite"></p>
+        <div class="grid" data-grid="business"></div>
+      </div>
+    </section>
+
+    <!-- ============ RRETH NESH ============ -->
+    <section id="rreth" class="section section-about">
+      <div class="wrap about-grid">
+        <h2 class="display-lg about-title">Rreth IKONA</h2>
+        <div class="about-copy">
+          <p class="lead-lg">IKONA REAL ESTATE është agjenci pronash në Shqipëri që merret me shitje, qira, prona biznesi dhe projekte të reja banimi.</p>
+          <p>Ne i prezantojmë pronat ashtu siç do t'i shihnit në vend: me planimetri të sakta, sipërfaqe neto dhe bruto, tur virtual dhe disponueshmëri të përditësuar. Çdo vizitë caktohet me një agjent që e njeh pronën dhe zonën.</p>
+          <ul class="services">
+            <li><h3>Shitje</h3><p>Apartamente, vila dhe njësi në projekte të reja.</p></li>
+            <li><h3>Qira</h3><p>Afat i shkurtër dhe i gjatë, me kontratë të qartë.</p></li>
+            <li><h3>Biznes</h3><p>Dyqane, zyra dhe ambiente tregtare.</p></li>
+            <li><h3>Projekte</h3><p>Shitje ekskluzive për zhvillues, me prezantim 3D.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAKT + REZERVIMI ============ -->
+    <section id="kontakt" class="section section-contact">
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          <h2 class="display-lg">Caktoni një vizitë</h2>
+          <p class="lead">Na shkruani në WhatsApp, na telefononi, ose plotësoni formularin dhe ju kthejmë përgjigje brenda ditës.</p>
+          <ul class="contact-list">
+            <li><span>Telefon</span><a class="js-phone" href="#">+355</a></li>
+            <li><span>WhatsApp</span><a class="js-whatsapp" href="#" target="_blank" rel="noopener">Shkruani tani</a></li>
+            <li><span>Instagram</span><a class="js-instagram" href="#" target="_blank" rel="noopener">@</a></li>
+            <li><span>Zyra</span><p class="js-city">Tiranë, Shqipëri</p></li>
+          </ul>
+        </div>
+        <form class="booking" id="booking-form" novalidate>
+          <h3 class="display-sm">Rezervo takimin</h3>
+          <div class="booking-row">
+            <label class="field"><span>Emri dhe mbiemri</span><input name="name" required autocomplete="name"></label>
+            <label class="field"><span>Telefoni</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+355 6X XXX XXXX"></label>
+          </div>
+          <label class="field"><span>Prona</span>
+            <select name="property" id="booking-property"><option value="">Zgjidhni pronën (opsionale)</option></select></label>
+          <div class="booking-row">
+            <label class="field"><span>Data</span><input name="date" type="date" required></label>
+            <label class="field"><span>Ora</span>
+              <select name="time"><option>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></label>
+          </div>
+          <fieldset class="radio-row">
+            <legend>Lloji i takimit</legend>
+            <label><input type="radio" name="kind" value="Vizitë në pronë" checked> Vizitë në pronë</label>
+            <label><input type="radio" name="kind" value="Video-thirrje"> Video-thirrje</label>
+          </fieldset>
+          <label class="field"><span>Mesazhi</span><textarea name="message" rows="3" placeholder="P.sh. dua një 2+1 në kat të lartë"></textarea></label>
+          <p class="form-error" id="booking-error" role="alert" hidden></p>
+          <button class="btn btn-gold btn-block" type="submit">Përgatit kërkesën</button>
+          <p class="form-note">Kërkesa përgatitet për WhatsApp me të gjitha të dhënat.</p>
+          <div class="booking-done" id="booking-done" role="status" hidden>
+            <p class="booking-done-title">Kërkesa është gati</p>
+            <p id="booking-summary"></p>
+            <a class="btn btn-gold btn-block" id="booking-wa" href="#" target="_blank" rel="noopener">Dërgoje në WhatsApp</a>
+            <p class="form-note">Ose telefononi: <span class="js-phone-text"></span></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="brand-word">IKONA</p>
+        <p class="footer-sub">Real Estate</p>
+      </div>
+      <nav class="footer-links" aria-label="Lidhje">
+        <a href="#shitje">Në shitje</a><a href="#qira">Me qira</a><a href="#biznes">Biznes</a>
+        <a href="#projekte">Projekte luksoze</a><a href="#rreth">Rreth nesh</a><a href="#kontakt">Kontakt</a>
+      </nav>
+      <p class="footer-legal">© <span id="year"></span> IKONA REAL ESTATE. Vizualizimet dhe planimetritë e Blocks Tirana janë nga albumi i shitjeve të zhvilluesit A&amp;E Development.</p>
+    </div>
+  </footer>
+
+  <!-- ============ DETAJET E PRONËS ============ -->
+  <div class="modal" id="property-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-panel">
+      <button class="modal-close" data-close aria-label="Mbyll">×</button>
+      <div class="pm-gallery">
+        <div class="pm-main" id="pm-main"></div>
+        <div class="pm-thumbs" id="pm-thumbs"></div>
+      </div>
+      <div class="pm-body">
+        <p class="pm-building" id="pm-building"></p>
+        <h2 class="display-md" id="pm-title"></h2>
+        <p class="status" id="pm-status"></p>
+        <p class="pm-price" id="pm-price"></p>
+        <dl class="spec-list spec-grid" id="pm-specs"></dl>
+        <p class="pm-desc" id="pm-desc"></p>
+        <ul class="tags" id="pm-features"></ul>
+        <div class="btn-row" id="pm-actions"></div>
+        <div class="map-frame map-small" id="pm-map"></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ TURI VIRTUAL ============ -->
+  <div class="tour" id="tour" role="dialog" aria-modal="true" aria-label="Turi virtual" hidden>
+    <canvas id="tour-canvas"></canvas>
+    <div class="tour-fade" id="tour-fade"></div>
+    <div class="tour-top">
+      <div>
+        <p class="tour-label">Tur virtual</p>
+        <p class="tour-title" id="tour-title">Apartament 2+1</p>
+      </div>
+      <div class="tour-top-actions">
+        <button class="btn btn-ghost btn-sm" id="tour-dollhouse">Pamje nga lart</button>
+        <button class="modal-close tour-close" id="tour-close" aria-label="Mbyll turin">×</button>
+      </div>
+    </div>
+    <div class="tour-room-name" id="tour-room-name">Dhoma e ndenjes</div>
+    <p class="tour-hint" id="tour-hint">Tërhiqni për të parë përreth. Prekni rrathët e artë për të lëvizur.</p>
+    <nav class="tour-rooms" id="tour-rooms" aria-label="Dhomat"></nav>
+    <div class="tour-hotspots" id="tour-hotspots"></div>
+    <div class="tour-zoom">
+      <button class="icon-btn" id="tour-zoom-in" aria-label="Zmadho"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button class="icon-btn" id="tour-zoom-out" aria-label="Zvogëlo"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    </div>
+  </div>
+
+  <!-- ============ GALERIA ============ -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="modal-close" data-lb="close" aria-label="Mbyll">×</button>
+    <button class="lb-nav lb-prev" data-lb="prev" aria-label="E mëparshmja"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button class="lb-nav lb-next" data-lb="next" aria-label="E radhës"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+
+  <a class="wa-float js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Na shkruani në WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c0-.2-.3-.3-.6-.5z"/></svg>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- ============ SKRIPTET ============ -->
+  <!-- Three.js ngarkohet vetëm kur hapet turi virtual (js/tour3d.js) -->
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/tour3d.js"></script>
+  <script src="js/listings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
